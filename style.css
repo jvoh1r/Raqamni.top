@@ -1,0 +1,28 @@
+body{
+    text-align: center;
+}
+#result{color: aliceblue;
+font-size: 22px;
+}
+#you{color: aliceblue;
+font-size: 20px;
+}
+#robot{color: aliceblue;
+font-size: 20px;
+}
+#number{
+    font-size: 20px;
+}
+#b{
+    margin-top: 15px;
+    background-color: rgb(26, 200, 200);
+    color: aliceblue;
+    border-color: rgb(26, 200, 200);
+    font-size: 18px;
+}
+.r{background-color: rgb(220, 58, 58);
+ display: inline-block;
+ width: 450px;
+ height: 250px;
+ padding-bottom: 10px;
+}
