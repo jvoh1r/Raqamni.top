@@ -1,16 +1,14 @@
-function findnumber(){
-let robot;
-    robot = Math.round(10*(Math.random()));
-    let number;
-    number = Number(document.getElementById("number").value);
-    if(number == robot){
-        document.getElementById('result').innerHTML = "yutdingiz"
-        document.getElementById('you').innerHTML = number;
-        document.getElementById('robot').innerHTML = robot;
-
+function login(){
+    let l = "Javohir"
+    let p = "Javohir1234"
+    let login = document.getElementById("login").value;
+    let parol = document.getElementById("password").value;
+    if(login == l && parol == p){
+        document.getElementById("message").innerHTML = "Saytga kirishingiz mumkin";
+        document.getElementById("message").style.color = "green"
+        
     }else{
-        document.getElementById('result').innerHTML = "yutqazdingiz"
-        document.getElementById('you').innerHTML = number;
-        document.getElementById('robot').innerHTML = robot;
+        document.getElementById("message").innerHTML = "Login yoki parol xato";
+        document.getElementById("message").style.color = "red"
     }
 }
