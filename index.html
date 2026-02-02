@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <title>Document</title>
+    <title>So‘zni Teskari Qilish</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="d">
-    <p id="message"></p>
-    <form>
-        <label>Login:</label><br><input id="login" type="text"><br>
-        <label>Parol:</label><br><input id="password" type="password">
-    </form>
-    <button class="b" onclick="login()">Kiritish</button>
-    <script src="app.js"></script>
+
+    <div class="container">
+        <input type="text" id="textInput" placeholder="So‘z yoki gap yozing">
+        <button onclick="reverseText()">Kiritish</button>
+
+        <p id="result"></p>
     </div>
+
+    <script src="app.js"></script>
 </body>
 </html>
